@@ -1,0 +1,33 @@
+{
+  "name": "road-to-devcon-tools",
+  "version": "1.0.0",
+  "description": "Onchain tools for Road to Devcon I: Transfer explainer, Multi-chain portfolio, and Event watcher.",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "road-to-devcon": "./bin/road-to-devcon.js",
+    "explain-wallet": "./bin/explain-wallet.js",
+    "multichain-portfolio": "./bin/multichain-portfolio.js",
+    "watch-events": "./bin/watch-events.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "explain-wallet": "tsx src/bin/explain-wallet.ts",
+    "multichain-portfolio": "tsx src/bin/multichain-portfolio.ts",
+    "watch-events": "tsx src/bin/watch-events.ts",
+    "test": "tsx test/run-tests.ts"
+  },
+  "dependencies": {
+    "alchemy-sdk": "^3.5.0",
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.5",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.4"
+  }
+}
